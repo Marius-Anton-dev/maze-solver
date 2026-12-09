@@ -1,0 +1,5 @@
+Moves that need to be taken to solve this maze: right right
+Coordinates of the solution path to this maze:
+1 1
+1 2
+1 3
